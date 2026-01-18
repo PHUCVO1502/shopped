@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/product.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="https://deo.shopeemobile.com/shopee/shopee-pcmall-live-sg/assets/icon_favicon_1_96.1ce0e05fc18a86e5.png"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="top-bar text-white">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <div class="d-flex">
+            <a
+              href="https://accounts.shopee.vn/seller/login?next=https%3A%2F%2Fbanhang.shopee.vn%2F"
+              class="me-2"
+              >Kênh Người Bán</a
+            >
+            <a
+              href="https://shopee.vn/seller/signup"
+              class="border-start ps-2 me-2"
+              >Trở thành Người Bán Shopee</a
+            >
+            <a href="https://shopee.vn/web" class="border-start ps-2 me-2"
+              >Tải ứng dụng</a
+            >
+            <div class="d-flex align-items-center">
+              <a href="/index.html" class="me-2 border-start ps-2">Kết nối</a>
+              <a
+                href="https://www.facebook.com/"
+                class="d-flex align-items-center"
+                ><ion-icon name="logo-facebook"></ion-icon
+              ></a>
+              <a
+                href="https://www.youtube.com/"
+                class="d-flex align-items-center"
+                ><ion-icon name="logo-youtube"></ion-icon
+              ></a>
+            </div>
+          </div>
+          <div class="d-inline-flex align-items-center">
+            <a href="/index.html" class="d-inline-flex align-items-center gap-1"
+              ><ion-icon name="notifications-outline"></ion-icon> Thông Báo</a
+            >
+            <a href="/index.html" class="d-inline-flex align-items-center gap-1"
+              ><ion-icon name="help-circle-outline"></ion-icon> Trợ Giúp</a
+            >
+            <div class="account-container1">
+              <a href="/html/signup.html" class="me-2F">Đăng Ký</a>
+              <a href="/html/login.html" class="border-start ps-2">Đăng Nhập</a>
+            </div>
+            <div class="account-container2 d-none align-items-center">
+              <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid bg-transparent p-0">
+                  <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="/index.htmlnavbarNavDarkDropdown"
+                    aria-controls="navbarNavDarkDropdown"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                  >
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div
+                    class="collapse navbar-collapse"
+                    id="navbarNavDarkDropdown"
+                  >
+                    <ul class="navbar-nav">
+                      <li class="nav-item dropdown">
+                        <button
+                          class="btn btn-dark dropdown-toggle bg-transparent border-0 d-flex align-items-center p-0"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          <ion-icon name="person-circle-outline"></ion-icon>
+                          <span
+                            class="ms-1"
+                            style="font-size: 14px"
+                            id="username"
+                          ></span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                          <li>
+                            <button class="dropdown-item" href="/index.html">
+                              Đăng Xuất
+                            </button>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="search-bar d-flex align-items-center">
+        <div class="search-container container d-flex align-items-center">
+          <a href="/index.html" class="me-3">
+            <img src="/img/logo.png" alt="Shopee Logo" class="logo" />
+          </a>
+          <div class="search-bar-input d-flex position-relative">
+            <input
+              type="text"
+              class="form-control search-input"
+              placeholder="Shopee bao ship 0Đ - Đăng ký ngay!"
+            />
+            <button class="btn btn-warning position-absolute" id="search-btn">
+              <ion-icon name="search-outline"></ion-icon>
+            </button>
+            <div
+              class="search-dropdown position-absolute bg-white top-100 d-flex flex-column"
+              style="width: 100%"
+            ></div>
+          </div>
+          <a href="/index.html" class="ms-3 text-white fs-4">
+            <ion-icon name="cart-outline"></ion-icon>
+          </a>
+        </div>
+        <div class="category-bar">
+          <div class="container d-flex">
+            <a href="/index.html">Áo Khoác Nữ</a>
+            <a href="/index.html">Áo Croptop Dài Tay</a>
+            <a href="/index.html">Áo Croptop Nữ Tay Lỡ</a>
+            <a href="/index.html">Set Đồ Nữ Phối Màu</a>
+            <a href="/index.html">Set Đồ Nữ Phong Cách</a>
+            <a href="/index.html">Quần Áo Chống Nắng Dạng Váy</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="detail-product-container"></main>
+    <script src="../js/detailProduct.js"></script>
+    <script src="../js/search.js"></script>
+    <script
+      src="https://kit.fontawesome.com/adfd9fef7b.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

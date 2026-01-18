@@ -1,0 +1,631 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+.slide {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+      135deg,
+      rgba(245, 61, 45, 0.9),
+      rgba(229, 61, 45, 0.8)
+    ),
+    url("https://picsum.photos/seed/ecommerce-shopping/1280/720.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+}
+.left-content {
+  width: 60%;
+  padding-left: 70px;
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.right-content {
+  width: 40%;
+  padding-left: 20px;
+  padding-right: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.title {
+  font-family: "Quicksand", sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+.title-container {
+  padding: 30px 70px 10px;
+}
+.subtitle {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+.keyword-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.keyword-item {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+  transition: transform 0.3s ease;
+}
+.keyword-item:hover {
+  transform: translateY(-5px);
+  background-color: rgba(255, 255, 255, 0.25);
+}
+.keyword-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.keyword-title i {
+  color: #ffd700;
+  margin-right: 10px;
+  font-size: 24px;
+}
+.keyword-title h3 {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
+.keyword-desc {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+}
+.presenter-info {
+  position: absolute;
+  bottom: 30px;
+  left: 70px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 16px;
+}
+.highlight {
+  color: #ffd700;
+  font-weight: 700;
+}
+.idea-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.idea-item {
+  display: flex;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+  transition: transform 0.3s ease;
+}
+.idea-item:hover {
+  transform: translateY(-5px);
+  background-color: rgba(255, 255, 255, 0.25);
+}
+.idea-icon {
+  color: #ffd700;
+  font-size: 32px;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+.idea-content h3 {
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.idea-content p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  line-height: 1.4;
+}
+.vision-box {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+  backdrop-filter: blur(5px);
+}
+.vision-box h2 {
+  color: #ffd700;
+  font-size: 28px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+.vision-box h2 i {
+  margin-right: 10px;
+}
+.vision-box p {
+  color: white;
+  font-size: 20px;
+  line-height: 1.5;
+}
+.quote {
+  font-style: italic;
+  position: relative;
+  padding-left: 20px;
+  border-left: 3px solid #ffd700;
+  margin-top: 20px;
+  color: rgba(255, 255, 255, 0.9);
+}
+.subtitle {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.9);
+  font-style: italic;
+}
+.content-container {
+  flex-grow: 1;
+  display: flex;
+  padding: 0 70px 40px;
+}
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 15px;
+  width: 100%;
+  height: fit-content;
+}
+.process-item {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 15px;
+  backdrop-filter: blur(5px);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+  height: fit-content;
+}
+.process-item:hover {
+  transform: translateY(-5px);
+  background-color: rgba(255, 255, 255, 0.25);
+}
+.process-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.process-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+.process-icon i {
+  color: #ffd700;
+  font-size: 20px;
+}
+.process-title {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
+.process-date {
+  color: #ffd700;
+  font-size: 12px;
+  margin-top: 2px;
+}
+.process-content {
+  flex-grow: 1;
+}
+.process-point {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+.process-point i {
+  color: #ffd700;
+  font-size: 14px;
+  margin-right: 6px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.process-point p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  line-height: 1.2;
+}
+.stage-number {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ffd700;
+  color: rgba(245, 61, 45, 1);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.process-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  background-color: #ffd700;
+  transition: width 0.5s ease;
+}
+p {
+  margin: 0 !important;
+}
+#slide-4 {
+  background: linear-gradient(
+      135deg,
+      rgba(245, 61, 45, 0.9),
+      rgba(229, 61, 45, 0.8)
+    ),
+    url("https://picsum.photos/seed/ecommerce-website/1280/720.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 25px;
+  width: 100%;
+}
+.feature-item {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 25px;
+  backdrop-filter: blur(5px);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+.feature-item:hover {
+  transform: translateY(-5px);
+  background-color: rgba(255, 255, 255, 0.25);
+}
+.feature-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.feature-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+.feature-icon i {
+  color: #ffd700;
+  font-size: 28px;
+}
+.feature-title {
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+}
+.feature-content {
+  flex-grow: 1;
+}
+.feature-point {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.feature-point i {
+  color: #ffd700;
+  font-size: 18px;
+  margin-right: 10px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.feature-point p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  line-height: 1.4;
+}
+.highlight {
+  color: #ffd700;
+  font-weight: 700;
+}
+.presenter-info {
+  position: absolute;
+  bottom: 20px;
+  left: 70px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 16px;
+}
+.fun-fact {
+  position: absolute;
+  bottom: 20px;
+  right: 70px;
+  background-color: rgba(255, 215, 0, 0.2);
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-style: italic;
+  max-width: 300px;
+}
+.evaluation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 100%;
+}
+.evaluation-item {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 25px;
+  backdrop-filter: blur(5px);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+.evaluation-item:hover {
+  transform: translateY(-5px);
+  background-color: rgba(255, 255, 255, 0.25);
+}
+.evaluation-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.evaluation-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+.evaluation-icon i {
+  color: #ffd700;
+  font-size: 28px;
+}
+.evaluation-title {
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+}
+.evaluation-content {
+  flex-grow: 1;
+}
+.evaluation-point {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.evaluation-point i {
+  color: #ffd700;
+  font-size: 18px;
+  margin-right: 10px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.evaluation-point p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  line-height: 1.4;
+}
+.highlight {
+  color: #ffd700;
+  font-weight: 700;
+}
+.presenter-info {
+  position: absolute;
+  bottom: 20px;
+  left: 70px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 16px;
+}
+.conclusion-container {
+  display: flex;
+  width: 100%;
+  gap: 30px;
+}
+.left-section {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+}
+.right-section {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+}
+.summary-box {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 25px;
+  backdrop-filter: blur(5px);
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+.summary-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.summary-title i {
+  color: #ffd700;
+  font-size: 28px;
+  margin-right: 15px;
+}
+.summary-title h3 {
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+}
+.summary-points {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.summary-point {
+  display: flex;
+  align-items: flex-start;
+}
+.summary-point i {
+  color: #ffd700;
+  font-size: 20px;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+.summary-point p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  line-height: 1.4;
+}
+.highlight {
+  color: #ffd700;
+  font-weight: 700;
+}
+.thank-you-box {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 25px;
+  backdrop-filter: blur(5px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-grow: 1;
+}
+.thank-you-icon {
+  font-size: 60px;
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+.thank-you-text {
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.thank-you-subtext {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 80%;
+}
+.contact-box {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 25px;
+  backdrop-filter: blur(5px);
+  margin-top: 25px;
+}
+.contact-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.contact-title i {
+  color: #ffd700;
+  font-size: 24px;
+  margin-right: 12px;
+}
+.contact-title h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+}
+.contact-item i {
+  color: #ffd700;
+  font-size: 20px;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+.contact-item p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+}
+.presenter-info {
+  position: absolute;
+  bottom: 20px;
+  left: 70px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 16px;
+}
+#slide-2 {
+  background: linear-gradient(
+      135deg,
+      rgba(245, 61, 45, 0.9),
+      rgba(229, 61, 45, 0.8)
+    ),
+    url("https://picsum.photos/seed/ecommerce-idea/1280/720.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#slide-3 {
+  background: linear-gradient(
+      135deg,
+      rgba(245, 61, 45, 0.9),
+      rgba(229, 61, 45, 0.8)
+    ),
+    url("https://picsum.photos/seed/web-development-process/1280/720.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#slide-5 {
+  background: linear-gradient(
+      135deg,
+      rgba(245, 61, 45, 0.9),
+      rgba(229, 61, 45, 0.8)
+    ),
+    url("https://picsum.photos/seed/website-evaluation/1280/720.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#slide-6 {
+  background: linear-gradient(
+      135deg,
+      rgba(245, 61, 45, 0.9),
+      rgba(229, 61, 45, 0.8)
+    ),
+    url("https://picsum.photos/seed/ecommerce-conclusion/1280/720.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
