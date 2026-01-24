@@ -15,7 +15,7 @@ function displayFlashsale(items) {
   flashsaleList.innerHTML = "";
   items.forEach((data) => {
     const template = `<div class="flashsale-item d-flex flex-column">
-          <a href="/html/product.html?id=${data.id}" style="text-decoration: none;">
+          <a href="./html/product.html?id=${data.id}" style="text-decoration: none;">
             <img src="${data["flashsale-img"]}" alt="" />
             <p class="text-danger">${data.price}</p>
             <p class="text-decoration-line-through text-secondary">${data.saledPrice}</p>
@@ -80,7 +80,7 @@ function displayRec(items) {
               <span class="sold">${data.desc}</span>
             </div>
             <div class="card-buttons">
-              <a class="btn btn-more" href="/html/product.html?id=${data.id}"><p>Mua ngay</p></a>
+              <a class="btn btn-more" href="./html/product.html?id=${data.id}"><p>Mua ngay</p></a>
             </div>
           </div>
         </div>`;
